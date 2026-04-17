@@ -1,0 +1,38 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.env
+
+# Data
+data/raw/
+data/processed/
+data/features/
+
+# Models
+models/
+
+# MLflow
+mlruns/
+
+# Reports (keep dir, ignore generated files)
+reports/*.png
+reports/*.html
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Coverage
+.coverage
+coverage.xml
+htmlcov/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/settings.json
+.idea/
