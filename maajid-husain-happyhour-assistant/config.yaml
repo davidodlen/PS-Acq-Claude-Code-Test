@@ -1,0 +1,29 @@
+# Team Fun Time Agent Configuration
+# Fill in all fields before running the agent.
+
+team:
+  # List every team member's email address
+  member_emails:
+    - alice@company.com
+    - bob@company.com
+    - carol@company.com
+    - dave@company.com
+  headcount: 4
+
+event:
+  date: "2026-05-15"          # YYYY-MM-DD
+  start_time: "5:00 PM"       # 12-hour format, e.g. "5:00 PM"
+  duration_hours: 2
+  city: "Chicago, IL"   # Used for activity search
+  budget_per_person: 75       # USD; omit or set to 0 for no budget limit
+
+fun_team_lead:
+  name: "Alice Smith"
+  email: "alice@company.com"
+  # slack_handle: "@alice"    # Optional; Gmail is used by default
+
+form:
+  response_deadline_days: 5   # Days before the event to collect responses by
+
+notifications:
+  follow_up_hours: 48         # Hours to wait before nudging unresponsive team lead
